@@ -10,10 +10,6 @@
   For business & inquires, contact me => syednisarhassan12@gmail.com
 -->
 
-<!--
-  Follow the instructions written in comments to create your stunning portfolio
--->
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -22,14 +18,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
 
-  <!-- Put your site title here -->
   <title>
-    Joshua Collis | An aspiring Game Developer based in Fairfax, Virginia.
+    Joshua Collis | An aspiring Technical Game Designer based in Fairfax, Virginia.
   </title>
 
-  <meta name="description" content="Add small description of yourslef.">
-  <!-- Add some coding keywords below, Ex: (React, CSS etc) -->
-  <meta name="keywords" content="JoshuaCollis, GameDevelopment, GameDesign, Unity, Unreal, Godot, GameEngine, GameDeveloper" />
+  <meta name="description" content="Portfolio of Joshua Collis, an aspiring technical game designer based in Fairfax, Virginia.">
+  <meta name="keywords" content="JoshuaCollis, TechnicalGameDesigner, GameDesign, GameDevelopment, Unity, Unreal, Godot, GameEngine, GameDeveloper" />
   <link rel="stylesheet" href="index.css" />
 </head>
 
@@ -38,11 +32,14 @@
   <!-- ***** Header ***** -->
 
   <header class="header" role="banner" id="top">
+
+    <!-- Gameplay background video (muted, looping). Falls back to header.jpg while loading. -->
     <video class="header__video" autoplay muted loop playsinline preload="auto"
-        poster="./images/header.jpg" aria-hidden="true">
+           poster="./images/header.jpg" aria-hidden="true">
       <source src="./videos/gameplay.webm" type="video/webm">
       <source src="./videos/gameplay.mp4" type="video/mp4">
     </video>
+
     <div class="row">
       <nav class="nav" role="navigation">
         <ul class="nav__items">
@@ -59,12 +56,9 @@
     <div class="header__text-box row">
       <div class="header__text">
         <h1 class="heading-primary">
-          <!-- Replace the following name with your name -->
           <span>Joshua Collis</span>
         </h1>
-        <!-- Put a small paragraph about yourself -->
-        <p>An aspiring Game Developer based out of Fairfax, Virginia.</p>
-        <a href="#contact" class="btn btn--pink">Get in touch</a>
+        <p>An aspiring Technical Game Designer based out of Fairfax, Virginia.</p>
       </div>
     </div>
   </header>
@@ -78,9 +72,30 @@
         <h2>My Work</h2>
         <div class="work__boxes">
 
-          <!-- Each div with the work__box class is a project. -->
+          <!-- Each div with the work__box class is a project.
+               Clicking its image opens a modal. The <template class="work__details">
+               holds the extra detail shown in that modal. -->
 
           <div class="work__box">
+            <template class="work__details">
+              <h4>Overview</h4>
+              <p>
+                A small-scale horror game made for the 2023 Halloween Jame Gam, built around tension and player agency.
+              </p>
+              <h4>My role</h4>
+              <ul>
+                <li>Project lead and primary programmer</li>
+                <li>Core gameplay systems, environment setup, and scripting</li>
+                <li>Basic AI behavior</li>
+                <li>Set up the GitHub workflow and assigned team roles</li>
+              </ul>
+              <h4>Outcome</h4>
+              <p>
+                Coordinated a small team under a hard deadline and delivered a complete, playable build.
+              </p>
+              <!-- Add more here: what you learned, what you'd change, screenshots, etc. -->
+            </template>
+
             <div class="work__text">
               <h3>You Can't See It</h3>
               <p>
@@ -94,20 +109,35 @@
               </ul>
 
               <div class="work__links">
-                <a href="https://potatoguy233.itch.io/you-cant-see-it" target="_blank" class="link__text">
+                <a href="https://potatoguy233.itch.io/you-cant-see-it" target="_blank" rel="noopener" class="link__text">
                   Itch.io Link <span>&rarr;</span>
                 </a>
-                <a href="https://github.com/PotatoGuy123/BodyHorrorGameJam" title="View Source Code" target="_blank">
+                <a href="https://github.com/PotatoGuy123/BodyHorrorGameJam" title="View Source Code" target="_blank" rel="noopener">
                   <img src="./images/github.svg" class="work__code" alt="GitHub">
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-              <img src="./images/project-1.png" class="work__image" alt="Project 1" />
+              <img src="./images/project-1.png" class="work__image" alt="You Can't See It" />
             </div>
           </div>
 
           <div class="work__box">
+            <template class="work__details">
+              <h4>Overview</h4>
+              <p>
+                A puzzle-oriented game created for the 2024 Halloween Jame Gam, shipped from concept to playable build within a constrained jam window.
+              </p>
+              <h4>My role</h4>
+              <ul>
+                <li>Led design and implementation of core mechanics and level logic</li>
+                <li>Integrated team-created assets, including models and music</li>
+                <li>Assigned roles based on individual strengths</li>
+                <li>Maintained a clean GitHub repository</li>
+              </ul>
+              <!-- Add more here: puzzle design notes, what you learned, screenshots, etc. -->
+            </template>
+
             <div class="work__text">
               <h3>Dead Ed</h3>
               <p>
@@ -123,21 +153,39 @@
               </ul>
 
               <div class="work__links">
-                <a href="https://theoptionalgames.itch.io/dead-ed" class="link__text">
+                <a href="https://theoptionalgames.itch.io/dead-ed" target="_blank" rel="noopener" class="link__text">
                   Itch.io Link <span>&rarr;</span>
                 </a>
-                <a href="https://github.com/PotatoGuy123/3dZobiePlatformer">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
+                <a href="https://github.com/PotatoGuy123/3dZobiePlatformer" title="View Source Code" target="_blank" rel="noopener">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-              <img src="./images/project-2.png" class="work__image" alt="Project 1" />
+              <img src="./images/project-2.png" class="work__image" alt="Dead Ed" />
             </div>
           </div>
 
           <div class="work__box">
-            
+            <template class="work__details">
+              <h4>Overview</h4>
+              <p>
+                A one-month Unreal Engine prototype, built as the final deliverable for GAME 310 (Digital Game Design).
+              </p>
+              <h4>My role</h4>
+              <ul>
+                <li>Project manager and sole programmer</li>
+                <li>Implemented core systems with Blueprints</li>
+                <li>Introduced behavior-tree AI</li>
+                <li>Adapted Git workflows for Unreal</li>
+              </ul>
+              <h4>Focus</h4>
+              <p>
+                Learning engine fundamentals and AI design patterns while iterating quickly within a fixed academic schedule.
+              </p>
+              <!-- Add more here: AI behavior breakdown, what you learned, screenshots, etc. -->
+            </template>
+
             <div class="work__text">
               <h3>Liquor Wizard</h3>
               <p>
@@ -151,32 +199,34 @@
               </ul>
 
               <div class="work__links">
-                <a href="https://potatoguy233.itch.io/liquor-wizard" class="link__text">
+                <a href="https://potatoguy233.itch.io/liquor-wizard" target="_blank" rel="noopener" class="link__text">
                   Itch.io Link <span>&rarr;</span>
                 </a>
-                <a href="https://github.com/PotatoGuy123/Game-310-group-project">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
+                <a href="https://github.com/PotatoGuy123/Game-310-group-project" title="View Source Code" target="_blank" rel="noopener">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-              <img src="./images/project-3.png" class="work__image" alt="Project 3" />
+              <img src="./images/project-3.png" class="work__image" alt="Liquor Wizard" />
             </div>
           </div>
 
           <div class="work__box">
             <template class="work__details">
               <h4>Overview</h4>
-              <p>Longer description of the game, the concept, and what the player does.</p>
+              <p>
+                A tightly scoped Godot entry for the GMTK 2026 Game Jam that prioritized polish, feel, and presentation over feature scope.
+              </p>
               <h4>My role</h4>
               <ul>
-                <li>Project lead and primary programmer</li>
-                <li>Built the core gameplay systems and enemy AI</li>
-                <li>Set up the GitHub workflow and assigned roles</li>
+                <li>One of several programmers and designers</li>
+                <li>Repository management, primarily through the command line</li>
+                <li>Helped keep the team focused on clarity and refinement</li>
               </ul>
-              <h4>Challenges &amp; what I learned</h4>
-              <p>What went wrong, what you'd change, what you took away.</p>
-              </template>
+              <!-- Add more here: which systems you built, what you learned, screenshots, etc. -->
+            </template>
+
             <div class="work__text">
               <h3>Samurai Free-fall Frenzy</h3>
               <p>
@@ -190,16 +240,18 @@
               </ul>
 
               <div class="work__links">
-                <a href="https://thejnrcgames.itch.io/samurai-free-fall-frenzy" class="link__text">
+                <a href="https://thejnrcgames.itch.io/samurai-free-fall-frenzy" target="_blank" rel="noopener" class="link__text">
                   Itch.io Link <span>&rarr;</span>
                 </a>
-                <a href="#">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
+                <!-- Add a GitHub link here once the repo is ready:
+                <a href="https://github.com/..." title="View Source Code" target="_blank" rel="noopener">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
                 </a>
+                -->
               </div>
             </div>
             <div class="work__image-box">
-              <img src="./images/project-4.png" class="work__image" alt="Project 4" />
+              <img src="./images/project-4.png" class="work__image" alt="Samurai Free-fall Frenzy" />
             </div>
           </div>
         </div>
@@ -213,16 +265,13 @@
         <h2>About Me</h2>
         <div class="about__content">
           <div class="about__text">
-            <!-- Replace the below paragraph with info about yourself -->
             <p>
-              An aspiring game developer with a burning passion for video games as a whole, motivated to innovate and take games to the next level. I have a focus on programming, project management, and leadership, as well as integrating complete assets others have made. I also have experience in multiple game engines, with several public builds in Godot and Unreal, as well as hands on experience in unity.
+              An aspiring technical game designer with a burning passion for video games as a whole, motivated to innovate and take games to the next level. I have a focus on programming, project management, and leadership, as well as integrating complete assets others have made. I also have experience in multiple game engines, with several public builds in Godot and Unreal, as well as hands on experience in unity.
             </p>
-            <!-- Provide a link to your resume -->
             <a href="./Directory/JoshuaCollis_Resume.pdf" download class="btn">My Resume</a>
           </div>
 
           <div class="about__photo-container">
-            <!-- Add a nice photo of yourself -->
             <img class="about__photo" src="./images/headshot.png" alt="" />
           </div>
         </div>
@@ -239,7 +288,6 @@
         <p>
           Looking for a motivated and hard working programmer/designer to help build your project? Have any questions? Have advice? Feel free to reach out and let me know. Easiest way is by the email listed below. 
         </p>
-        <!-- Replace the email with yours -->
         <a href="mailto:joshua.collis233@gmail.com" class="btn">joshua.collis233@gmail.com</a>
       </div>
     </div>
@@ -249,7 +297,6 @@
 
   <footer role="contentinfo" class="footer">
     <div class="row">
-      <!-- Update the links to point to your accounts -->
       <ul class="footer__social-links">
         <li class="footer__social-link-item">
           <a href="https://github.com/PotatoGuy123" title="Link to Github Profile">
@@ -276,24 +323,100 @@
     </div>
   </footer>
 
-<div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-  <div class="modal__backdrop" data-close></div>
-  <div class="modal__content" tabindex="-1">
-    <button class="modal__close" data-close aria-label="Close details">&times;</button>
-    <img class="modal__image" src="" alt="">
-    <div class="modal__body">
-      <h3 id="modal-title"></h3>
-      <ul class="work__list modal__tags"></ul>
-      <div class="modal__details"></div>
-      <div class="work__links modal__links"></div>
+  <!-- ***** Project details modal ***** -->
+
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__content" tabindex="-1">
+      <button class="modal__close" data-close aria-label="Close details">&times;</button>
+      <img class="modal__image" src="" alt="">
+      <div class="modal__body">
+        <h3 id="modal-title"></h3>
+        <ul class="work__list modal__tags"></ul>
+        <div class="modal__details"></div>
+        <div class="work__links modal__links"></div>
+      </div>
     </div>
   </div>
-</div>
-  
+
   <a href="#top" class="back-to-top" title="Back to Top">
     <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
   </a>
   <script src="./index.js"></script>
+
+  <script>
+    (() => {
+      // Show the still image instead of the video for visitors who prefer reduced motion
+      const bg = document.querySelector(".header__video");
+      if (bg && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        bg.pause();
+        bg.removeAttribute("autoplay");
+      }
+
+      // Project details modal
+      const modal = document.getElementById("project-modal");
+      const content = modal.querySelector(".modal__content");
+      const imgEl = modal.querySelector(".modal__image");
+      const titleEl = modal.querySelector("#modal-title");
+      const tagsEl = modal.querySelector(".modal__tags");
+      const detailsEl = modal.querySelector(".modal__details");
+      const linksEl = modal.querySelector(".modal__links");
+      let lastFocused = null;
+
+      function openModal(box) {
+        const img = box.querySelector(".work__image");
+        lastFocused = document.activeElement;
+
+        imgEl.src = img.src;
+        imgEl.alt = img.alt;
+        titleEl.textContent = box.querySelector("h3").textContent;
+        tagsEl.innerHTML = box.querySelector(".work__list").innerHTML;
+        linksEl.innerHTML = box.querySelector(".work__links").innerHTML;
+
+        const tpl = box.querySelector("template.work__details");
+        detailsEl.innerHTML = "";
+        if (tpl) {
+          detailsEl.appendChild(tpl.content.cloneNode(true));
+        } else {
+          detailsEl.innerHTML = box.querySelector(".work__text p").outerHTML;
+        }
+
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+        content.scrollTop = 0;
+        content.focus();
+      }
+
+      function closeModal() {
+        modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("modal-open");
+        if (lastFocused) lastFocused.focus();
+      }
+
+      document.querySelectorAll(".work__box").forEach((box) => {
+        const imageBox = box.querySelector(".work__image-box");
+        imageBox.setAttribute("tabindex", "0");
+        imageBox.setAttribute("role", "button");
+        imageBox.setAttribute("aria-label", "View project details");
+        imageBox.addEventListener("click", () => openModal(box));
+        imageBox.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openModal(box);
+          }
+        });
+      });
+
+      modal.addEventListener("click", (e) => {
+        if (e.target.hasAttribute("data-close")) closeModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modal.classList.contains("is-open")) closeModal();
+      });
+    })();
+  </script>
 </body>
 
 </html>

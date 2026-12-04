@@ -404,23 +404,48 @@ body:not(.user-is-tabbing) a:focus {
 /* --------------------------------------- */
 
 .header {
-    background: linear-gradient(rgba(0,0,0, .1), rgba(0,0,0, .4)), 
-        url('./images/header.jpg');
-    height: 100vh;
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
+    position: relative;
+    overflow: hidden;
+    background: url('./images/header.jpg') center / cover no-repeat; /* fallback if the video can't load */
+    height: 70vh;
+    min-height: 50rem;
     font-size: var(--font-size-normal);
+}
+
+/* Gameplay video sits behind everything else in the header */
+.header__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+    z-index: 0;
+}
+
+/* Dark overlay so the text stays readable over the footage */
+.header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(rgba(0, 0, 0, .25), rgba(0, 0, 0, .55));
+}
+
+.header .nav {
+    position: relative;
+    z-index: 2;
 }
 
 .header__text {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
+    z-index: 2;
 }
 
 .header__text p {
-    margin: 1.5rem 0 3.5rem;
+    margin: 1.5rem 0 0;
     max-width: var(--container-medium-width);
     font-family: 'Jost', sans-serif;
     font-size: var(--font-size-medium);
@@ -614,17 +639,30 @@ body:not(.user-is-tabbing) a:focus {
 
 /* ----- Project detail modal ----- */
 
+/* The box shrink-wraps the image, so the slide-up bar lines up with the image edges exactly */
 .work__image-box {
-    cursor: pointer;
     position: relative;
     overflow: hidden;
-    border: var(--border-light);
-    transition: border-color .2s;
+    cursor: pointer;
+    display: block;
+    flex: 0 1 auto;
+    width: fit-content;
+    max-width: 100%;
+    min-width: 0;
+    align-self: center;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.work__image-box:hover,
-.work__image-box:focus-visible {
-    border-color: var(--pink);
+.work__image {
+    display: block;
+}
+
+/* Guaranteed breathing room between the text and the image on desktop */
+@media(min-width: 901px) {
+    .work__text {
+        margin-right: 20rem;
+    }
 }
 
 .work__image-box::after {
@@ -640,6 +678,7 @@ body:not(.user-is-tabbing) a:focus {
     background: rgba(255, 50, 88, .9);
     transform: translateY(100%);
     transition: transform .25s cubic-bezier(1, 0.68, 0.16, 0.9);
+    pointer-events: none;
 }
 
 .work__image-box:hover::after,
@@ -648,7 +687,7 @@ body:not(.user-is-tabbing) a:focus {
 }
 
 .work__image-box:focus {
-    outline: none; /* the pink border above is the focus style */
+    outline: none; /* the slide-up bar is the focus indicator */
 }
 
 .modal {
