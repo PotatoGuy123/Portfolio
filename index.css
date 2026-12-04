@@ -611,3 +611,170 @@ body:not(.user-is-tabbing) a:focus {
         padding: var(--gutter-medium) 0;
     } 
 }
+
+/* ----- Project detail modal ----- */
+
+.work__image-box {
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    border: var(--border-light);
+    transition: border-color .2s;
+}
+
+.work__image-box:hover,
+.work__image-box:focus-visible {
+    border-color: var(--pink);
+}
+
+.work__image-box::after {
+    content: 'View details \2192';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 1rem;
+    text-align: center;
+    font-family: 'Jost', sans-serif;
+    color: var(--white);
+    background: rgba(255, 50, 88, .9);
+    transform: translateY(100%);
+    transition: transform .25s cubic-bezier(1, 0.68, 0.16, 0.9);
+}
+
+.work__image-box:hover::after,
+.work__image-box:focus-visible::after {
+    transform: translateY(0);
+}
+
+.work__image-box:focus {
+    outline: none; /* the pink border above is the focus style */
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: var(--gutter-small);
+}
+
+.modal.is-open {
+    display: flex;
+}
+
+.modal__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .85);
+}
+
+.modal__content {
+    position: relative;
+    width: min(90rem, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #0d0d0d;
+    border: 1px solid var(--pink);
+    outline: none;
+    animation: modal-in .25s ease-out;
+}
+
+.modal__image {
+    display: block;
+    width: 100%;
+    max-height: 45vh;
+    object-fit: contain;
+    background: var(--black);
+    border-bottom: var(--border-light);
+}
+
+.modal__body {
+    isolation: isolate; /* keeps the .link__text hover fill from hiding behind the modal */
+    padding: var(--gutter-normal) var(--gutter-medium) var(--gutter-medium);
+}
+
+@media(max-width: 600px) {
+    .modal__body {
+        padding: var(--gutter-small) var(--gutter-small) var(--gutter-normal);
+    }
+}
+
+.modal__body h3 {
+    font-size: var(--font-size-medium-1);
+}
+
+.modal__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin: 0 0 var(--gutter-normal);
+}
+
+.modal__tags li {
+    padding: .2rem 1.4rem;
+    font-family: 'Jost', sans-serif;
+    font-size: var(--font-size-small);
+    border: 1px solid var(--pink);
+    border-radius: 99px;
+}
+
+.modal__details h4 {
+    margin: var(--gutter-normal) 0 .5rem;
+    font-family: 'Jost', sans-serif;
+    font-weight: 400;
+    font-size: var(--font-size-medium);
+    color: var(--pink);
+}
+
+.modal__details p {
+    margin: 0 0 var(--gutter-small);
+}
+
+.modal__details ul {
+    padding-left: 2.2rem;
+    margin-bottom: var(--gutter-small);
+}
+
+.modal__details li {
+    margin-bottom: .6rem;
+}
+
+.modal__links {
+    margin-top: var(--gutter-normal);
+    padding-top: var(--gutter-small);
+    border-top: var(--border-light);
+}
+
+.modal__close {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    z-index: 2;
+    width: 4.4rem;
+    height: 4.4rem;
+    border: 0;
+    border-radius: 50%;
+    background: var(--pink);
+    color: var(--white);
+    font-size: 3rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: transform .2s;
+}
+
+.modal__close:hover {
+    transform: scale(1.1);
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+@keyframes modal-in {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: none; }
+}

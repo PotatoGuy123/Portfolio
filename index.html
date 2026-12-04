@@ -38,6 +38,11 @@
   <!-- ***** Header ***** -->
 
   <header class="header" role="banner" id="top">
+    <video class="header__video" autoplay muted loop playsinline preload="auto"
+        poster="./images/header.jpg" aria-hidden="true">
+      <source src="./videos/gameplay.webm" type="video/webm">
+      <source src="./videos/gameplay.mp4" type="video/mp4">
+    </video>
     <div class="row">
       <nav class="nav" role="navigation">
         <ul class="nav__items">
@@ -121,7 +126,7 @@
                 <a href="https://theoptionalgames.itch.io/dead-ed" class="link__text">
                   Itch.io Link <span>&rarr;</span>
                 </a>
-                <a href="https://github.com/PotatoGuy123/3dZobiePlatformer/settings">
+                <a href="https://github.com/PotatoGuy123/3dZobiePlatformer">
                   <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
                 </a>
               </div>
@@ -132,6 +137,7 @@
           </div>
 
           <div class="work__box">
+            
             <div class="work__text">
               <h3>Liquor Wizard</h3>
               <p>
@@ -159,6 +165,18 @@
           </div>
 
           <div class="work__box">
+            <template class="work__details">
+              <h4>Overview</h4>
+              <p>Longer description of the game, the concept, and what the player does.</p>
+              <h4>My role</h4>
+              <ul>
+                <li>Project lead and primary programmer</li>
+                <li>Built the core gameplay systems and enemy AI</li>
+                <li>Set up the GitHub workflow and assigned roles</li>
+              </ul>
+              <h4>Challenges &amp; what I learned</h4>
+              <p>What went wrong, what you'd change, what you took away.</p>
+              </template>
             <div class="work__text">
               <h3>Samurai Free-fall Frenzy</h3>
               <p>
@@ -258,6 +276,20 @@
     </div>
   </footer>
 
+<div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__content" tabindex="-1">
+    <button class="modal__close" data-close aria-label="Close details">&times;</button>
+    <img class="modal__image" src="" alt="">
+    <div class="modal__body">
+      <h3 id="modal-title"></h3>
+      <ul class="work__list modal__tags"></ul>
+      <div class="modal__details"></div>
+      <div class="work__links modal__links"></div>
+    </div>
+  </div>
+</div>
+  
   <a href="#top" class="back-to-top" title="Back to Top">
     <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
   </a>
