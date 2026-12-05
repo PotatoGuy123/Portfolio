@@ -890,3 +890,116 @@ body.modal-open {
     font-size: var(--font-size-normal);
     color: var(--pink);
 }
+
+/* Extra popup content: team size, figures, GIF pair */
+.modal__details .modal__meta {
+    margin: 0 0 var(--gutter-small);
+    font-family: 'Jost', sans-serif;
+    color: var(--pink);
+}
+
+.modal__details .modal__meta strong {
+    font-weight: 400;
+}
+
+.modal__figure {
+    margin: var(--gutter-small) 0;
+}
+
+.modal__figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: var(--border-light);
+}
+
+.modal__figure figcaption {
+    margin-top: .8rem;
+    text-align: center;
+    font-family: 'Jost', sans-serif;
+    color: var(--white);
+}
+
+.modal__gifs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gutter-small);
+}
+
+.modal__gifs .modal__figure {
+    margin: 0;
+}
+
+@media(max-width: 600px) {
+    .modal__gifs {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Click-to-enlarge images inside popups */
+.modal__figure img {
+    cursor: zoom-in;
+    transition: border-color .2s;
+}
+
+.modal__figure img:hover,
+.modal__figure img:focus-visible {
+    border-color: var(--pink);
+    outline: none;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1100; /* above the project popup (1000) */
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--gutter-small);
+    background: rgba(0, 0, 0, .94);
+    cursor: zoom-out;
+}
+
+.lightbox.is-open {
+    display: flex;
+}
+
+.lightbox__figure {
+    margin: 0;
+    max-width: 100%;
+    text-align: center;
+}
+
+.lightbox__img {
+    display: block;
+    max-width: 100%;
+    max-height: 85vh;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.lightbox__caption {
+    margin-top: 1rem;
+    font-family: 'Jost', sans-serif;
+    color: var(--white);
+}
+
+.lightbox__caption:empty {
+    display: none;
+}
+
+.lightbox__close {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    width: 4.4rem;
+    height: 4.4rem;
+    border: 0;
+    border-radius: 50%;
+    background: var(--pink);
+    color: var(--white);
+    font-size: 3rem;
+    line-height: 1;
+    cursor: pointer;
+}

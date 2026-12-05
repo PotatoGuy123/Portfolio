@@ -79,23 +79,45 @@
 
           <div class="work__box">
             <template class="work__details">
+              <p class="modal__meta"><strong>Team size:</strong> 6</p>
               <h4>Overview</h4>
               <p>
-                A tightly scoped Godot entry for the GMTK 2026 Game Jam that prioritized polish, feel, and presentation over feature scope.
+                Samurai Free-fall Frenzy is a tightly scoped Godot entry for the GMTK 2026 Game Jam, written in gdScript. The team deliberately prioritized polish, game feel, and presentation over feature count, so every system that shipped was tuned until it felt right.
               </p>
-              <h4>My role</h4>
+              <h4>What I designed and built</h4>
               <ul>
-                <li>One of several programmers and designers</li>
-                <li>Repository management, primarily through the command line</li>
-                <li>Helped keep the team focused on clarity and refinement</li>
+                <li><strong>All three enemies:</strong> I designed and programmed every enemy in the game, covering both what each one does and how it is implemented.</li>
+                <li><strong>The parry system:</strong> I designed the parry mechanic that the combat is built around.</li>
+                <li><strong>Player after-image VFX:</strong> I made the after-image effect that trails the player, adding speed and visual clarity to their movement.</li>
+                <li><strong>Repository management:</strong> I managed the GitHub repository for the team, primarily through the command line.</li>
               </ul>
-              <!-- Add more here: which systems you built, what you learned, screenshots, etc. -->
+              <h4>Parry mechanic</h4>
+              <!-- Save your GIFs as images/parry-1.gif and images/parry-2.gif (or change the src values below). -->
+              <div class="modal__gifs">
+                <figure class="modal__figure">
+                  <img src="./images/parry-1.gif" alt="Parry mechanic gameplay GIF 1" onerror="this.closest('figure').hidden = true">
+                </figure>
+                <figure class="modal__figure">
+                  <img src="./images/parry-2.gif" alt="Parry mechanic gameplay GIF 2" onerror="this.closest('figure').hidden = true">
+                </figure>
+              </div>
+              <h4>Technical design focus</h4>
+              <ul>
+                <li>A parry system lives or dies on feel, so the design and the implementation had to be developed together rather than separately. That is the kind of design work I enjoy most.</li>
+                <li>Designing three enemies meant thinking about how each one interacts with the parry, so the enemies and the player's core mechanic support each other.</li>
+                <li>Building the after-image effect myself sits between design and technical art: a small piece of VFX that directly improves how the game reads and feels.</li>
+              </ul>
+              <h4>Team and process</h4>
+              <p>
+                I was one of several programmers and designers on the team. Beyond my own systems, I helped keep the group focused on clarity and refinement, and kept the repository organized so everyone could work in parallel under jam time pressure.
+              </p>
+              <!-- Add more here: how the parry window works, how each enemy behaves, screenshots/GIFs of the parry and after-image. -->
             </template>
 
             <div class="work__text">
               <h3>Samurai Free-fall Frenzy</h3>
               <p>
-                Tightly scoped Godot entry for the GMTK 2026 Game Jam. Contributed as one of several programmers and designers, with additional responsibility for repository management. Prioritized polish, feel, and presentation over feature scope. Managed the GitHub repository primarily through the command line and helped keep the team focused on clarity and refinement.
+                A polished Godot entry for the GMTK 2026 Game Jam. I designed and programmed all three enemies and the parry system, built the player's after-image VFX, and managed the team's repository.
               </p>
               <ul class="work__list">
                 <li>Godot</li>
@@ -122,28 +144,41 @@
 
           <div class="work__box">
             <template class="work__details">
+              <p class="modal__meta"><strong>Team size:</strong> 3</p>
               <h4>Overview</h4>
               <p>
-                A one-month Unreal Engine prototype, built as the final deliverable for GAME 310 (Digital Game Design).
+                Liquor Wizard is a one-month Unreal Engine prototype and the final deliverable for GAME 310 (Digital Game Design). It is a boomer shooter, built to be fast, readable, and fun within a fixed academic schedule.
               </p>
-              <h4>My role</h4>
+              <h4>What I designed and built</h4>
               <ul>
-                <li>Project manager and sole programmer</li>
-                <li>Implemented core systems with Blueprints</li>
-                <li>Introduced behavior-tree AI</li>
-                <li>Adapted Git workflows for Unreal</li>
+                <li><strong>Core systems:</strong> I designed and programmed all of the game's core systems.</li>
+                <li><strong>Player controls:</strong> I designed and implemented the player's controls from scratch.</li>
+                <li><strong>Every enemy:</strong> I designed and programmed all of the enemies in the game, using behavior trees to drive their AI.</li>
+                <li><strong>Blueprints:</strong> I built these systems in Unreal's Blueprint visual scripting, showcasing what I can do with it.</li>
               </ul>
-              <h4>Focus</h4>
+              <h4>Enemy AI</h4>
+              <!-- Save your screenshot as images/boss-behavior-tree.png (or change the src below). -->
+              <figure class="modal__figure">
+                <img src="./images/boss-behavior-tree.png" alt="Boss Behavior Tree" onerror="this.closest('figure').hidden = true">
+                <figcaption>Boss Behavior Tree</figcaption>
+              </figure>
+              <h4>Technical design focus</h4>
+              <ul>
+                <li>Because I owned the systems, the controls, and the enemies, I could design them as one connected whole and tune them against each other, instead of designing pieces in isolation.</li>
+                <li>Behavior trees were new territory for this project. Using them for the enemies taught me AI design patterns and how to structure enemy behavior so it is both readable and easy to iterate on.</li>
+                <li>A fast boomer shooter depends on the feel of its movement and combat, so the one-month schedule pushed me to iterate quickly and test constantly.</li>
+              </ul>
+              <h4>Team and process</h4>
               <p>
-                Learning engine fundamentals and AI design patterns while iterating quickly within a fixed academic schedule.
+                I acted as both project manager and sole programmer. I also adapted our Git workflow for Unreal Engine, which handles project files differently than the engines I had used before, so the team could collaborate without conflicts.
               </p>
-              <!-- Add more here: AI behavior breakdown, what you learned, screenshots, etc. -->
+              <!-- Add more here: enemy types and how their behavior trees work, weapon/movement design, screenshots/GIFs. -->
             </template>
 
             <div class="work__text">
               <h3>Liquor Wizard</h3>
               <p>
-                One-month Unreal Engine prototype developed as the final deliverable for GAME 310 (Digital Game Design). Acted as both project manager and sole programmer. Implemented core systems with Blueprints, introduced behavior-tree AI, and adapted Git workflows for Unreal. Focused on learning engine fundamentals, AI design patterns, and rapid iteration within a fixed academic schedule.
+                A one-month Unreal Engine boomer shooter for GAME 310. I designed and programmed the core systems, player controls, and every enemy using Blueprints and behavior trees, while also managing the project.
               </p>
               <ul class="work__list">
                 <li>Unreal Engine</li>
@@ -168,26 +203,35 @@
 
           <div class="work__box">
             <template class="work__details">
+              <p class="modal__meta"><strong>Team size:</strong> 5</p>
               <h4>Overview</h4>
               <p>
-                A puzzle-oriented game created for the 2024 Halloween Jame Gam, shipped from concept to playable build within a constrained jam window.
+                Dead Ed is a puzzle-oriented game created in Godot for the 2024 Halloween Jame Gam. The team took it from concept to a fully playable build within a constrained jam window.
               </p>
-              <h4>My role</h4>
+              <h4>What I designed and built</h4>
               <ul>
-                <li>Led design and implementation of core mechanics and level logic</li>
-                <li>Integrated team-created assets, including models and music</li>
-                <li>Assigned roles based on individual strengths</li>
-                <li>Maintained a clean GitHub repository</li>
+                <li><strong>Character switching:</strong> I designed and built the system that lets the player switch between multiple characters.</li>
+                <li><strong>Physics and interactions:</strong> I designed and implemented the physics and the interactions between each character, which define how they affect each other and the world.</li>
+                <li><strong>Core mechanics and level logic:</strong> I led the design and implementation of the mechanics and the logic behind the levels.</li>
+                <li><strong>Asset integration:</strong> I integrated models and music made by teammates into the game.</li>
               </ul>
-              <!-- Add more here: puzzle design notes, what you learned, screenshots, etc. -->
+              <h4>Technical design focus</h4>
+              <ul>
+                <li>In a puzzle game with several characters, the rules for switching and for how characters interact determine which puzzles are even possible. Designing those rules and implementing them was effectively one job.</li>
+                <li>Getting physics interactions between characters to behave consistently is a technical problem with a direct design payoff, because puzzles only work when the systems are predictable.</li>
+                <li>Integrating assets from teammates meant building systems flexible enough to take finished models and music without rework.</li>
+              </ul>
+              <h4>Team and process</h4>
+              <p>
+                I led the design, assigned roles based on each teammate's strengths, and kept a clean GitHub repository so the team could work in parallel. That structure is what let us ship a complete build in a short window.
+              </p>
+              <!-- Add more here: example puzzles, how the characters differ, screenshots/GIFs of the switching and physics. -->
             </template>
 
             <div class="work__text">
               <h3>Dead Ed</h3>
               <p>
-                Puzzle-oriented game created for the 2024 Halloween Jame Gam. Led design and implementation of core mechanics and level logic while integrating team-created assets (models, music). 
-                Strengthened project-management practices by assigning roles based on individual strengths and maintaining a clean GitHub repository. 
-                Shipped a fully playable build from concept in a constrained jam window.
+                A puzzle-oriented game from the 2024 Halloween Jame Gam. I built its core systems, including switching between multiple characters and the physics and interactions between them.
               </p>
               <ul class="work__list">
                 <li>Godot</li>
@@ -212,28 +256,41 @@
 
           <div class="work__box">
             <template class="work__details">
+              <p class="modal__meta"><strong>Team size:</strong> 4</p>
               <h4>Overview</h4>
               <p>
-                A small-scale horror game made for the 2023 Halloween Jame Gam, built around tension and player agency.
+                You Can't See It is a small-scale horror game made in Godot for the 2023 Halloween Jame Gam. It focuses on tension and player agency, and the team delivered a complete, playable build under a hard deadline.
               </p>
-              <h4>My role</h4>
+              <h4>What I designed and built</h4>
               <ul>
-                <li>Project lead and primary programmer</li>
-                <li>Core gameplay systems, environment setup, and scripting</li>
-                <li>Basic AI behavior</li>
-                <li>Set up the GitHub workflow and assigned team roles</li>
+                <li><strong>The invisible enemy:</strong> I designed and programmed it myself from the ground up, including its basic AI behavior.</li>
+                <li><strong>Research:</strong> To design it well, I studied other mascot horror games to understand how they build their enemies and threat.</li>
+                <li><strong>Player controller:</strong> I contributed to the player controller.</li>
+                <li><strong>Game progression:</strong> I played a major role in designing how the game progresses from start to finish.</li>
+                <li><strong>Core gameplay and environment:</strong> I owned core gameplay systems, environment setup, and scripting.</li>
               </ul>
-              <h4>Outcome</h4>
               <p>
-                Coordinated a small team under a hard deadline and delivered a complete, playable build.
+                <a href="https://github.com/PotatoGuy123/BodyHorrorGameJam/blob/main/Godot%20Intergration%20tests/Navmesh/Enemy.gd" class="link__text" target="_blank" rel="noopener">
+                  View the invisible enemy's AI script on GitHub <span>&rarr;</span>
+                </a>
               </p>
-              <!-- Add more here: what you learned, what you'd change, screenshots, etc. -->
+              <h4>Technical design focus</h4>
+              <ul>
+                <li>An enemy the player can't see changes the whole design problem: its behavior has to create tension and still feel fair, so design decisions and implementation constantly affected each other.</li>
+                <li>Researching existing games before building is a habit I bring to design work: I look at how the genre solves a problem, then decide what to keep and what to change.</li>
+                <li>Designing the progression meant thinking about pacing across the whole game, not only the moment-to-moment behavior of one system.</li>
+              </ul>
+              <h4>Team and process</h4>
+              <p>
+                I was the project lead and primary programmer. I coordinated a small team under the deadline, set up our GitHub workflow, and assigned roles so everyone had clear ownership.
+              </p>
+              <!-- Add more here: how the enemy behaves, how progression is paced, screenshots/GIFs. -->
             </template>
 
             <div class="work__text">
               <h3>You Can't See It</h3>
               <p>
-                Small-scale horror game developed for the 2023 Halloween Jame Gam. Served as project lead and primary programmer, owning core gameplay systems, environment setup, scripting, and basic AI behavior. Coordinated a small team under a hard deadline while establishing GitHub workflow and role assignments. Delivered a complete, playable build focused on tension and player agency.
+                A small horror game for the 2023 Halloween Jame Gam. I led the project, designed and programmed the invisible enemy from the ground up, and helped shape the player controller and the game's progression.
               </p>
               <ul class="work__list">
                 <li>Godot</li>
@@ -267,7 +324,7 @@
         <div class="about__content">
           <div class="about__text">
             <p>
-              An aspiring technical game designer with a burning passion for video games as a whole, motivated to innovate and take games to the next level. I have a focus on programming, project management, and leadership, as well as integrating complete assets others have made. I also have experience in multiple game engines, with several public builds in Godot and Unreal, as well as hands on experience in unity.
+              An aspiring technical game designer who designs gameplay systems and builds them too. In my projects I have designed and programmed enemy AI, player controls, and systems like character switching, physics interactions, and a parry mechanic, using behavior trees, Blueprints, and gdScript. I back that up with project management and leadership: leading small teams, setting up GitHub workflows, and integrating assets others have made. I have several public builds in Godot and Unreal, as well as hands-on experience in Unity.
             </p>
             <a href="./Directory/JoshuaCollis_Resume.pdf" download class="btn">My Resume</a>
           </div>
@@ -340,6 +397,16 @@
     </div>
   </div>
 
+  <!-- ***** Image lightbox (click a screenshot/GIF in a project popup) ***** -->
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Enlarged image">
+    <button class="lightbox__close" aria-label="Close enlarged image">&times;</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="" alt="">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+  </div>
+
   <a href="#top" class="back-to-top" title="Back to Top">
     <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
   </a>
@@ -381,6 +448,7 @@
         } else {
           detailsEl.innerHTML = box.querySelector(".work__text p").outerHTML;
         }
+        enhanceFigures();
 
         modal.classList.add("is-open");
         modal.setAttribute("aria-hidden", "false");
@@ -410,11 +478,63 @@
         });
       });
 
+      // Click-to-enlarge for screenshots and GIFs inside the popup
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = lightbox.querySelector(".lightbox__img");
+      const lightboxCaption = lightbox.querySelector(".lightbox__caption");
+      const lightboxClose = lightbox.querySelector(".lightbox__close");
+      let lightboxOpener = null;
+
+      function enhanceFigures() {
+        detailsEl.querySelectorAll(".modal__figure img").forEach((img) => {
+          img.setAttribute("tabindex", "0");
+          img.setAttribute("role", "button");
+          img.setAttribute("title", "Click to enlarge");
+          img.setAttribute("aria-label", (img.alt || "Image") + " (click to enlarge)");
+        });
+      }
+
+      function openLightbox(img) {
+        lightboxOpener = img;
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxImg.alt = img.alt;
+        const cap = img.closest("figure").querySelector("figcaption");
+        lightboxCaption.textContent = cap ? cap.textContent : "";
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+        lightboxClose.focus();
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+        lightbox.setAttribute("aria-hidden", "true");
+        lightboxImg.removeAttribute("src");
+        if (lightboxOpener) lightboxOpener.focus();
+      }
+
+      detailsEl.addEventListener("click", (e) => {
+        const img = e.target.closest(".modal__figure img");
+        if (img) openLightbox(img);
+      });
+      detailsEl.addEventListener("keydown", (e) => {
+        const img = e.target.closest(".modal__figure img");
+        if (img && (e.key === "Enter" || e.key === " ")) {
+          e.preventDefault();
+          openLightbox(img);
+        }
+      });
+      lightbox.addEventListener("click", closeLightbox);
+
       modal.addEventListener("click", (e) => {
         if (e.target.hasAttribute("data-close")) closeModal();
       });
       document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && modal.classList.contains("is-open")) closeModal();
+        if (e.key !== "Escape") return;
+        if (lightbox.classList.contains("is-open")) {
+          closeLightbox();
+        } else if (modal.classList.contains("is-open")) {
+          closeModal();
+        }
       });
     })();
   </script>
