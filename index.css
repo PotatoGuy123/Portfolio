@@ -58,6 +58,7 @@ html {
     font-size: 62.5%; /* (16/10)*100 = 62.5% => 1rem = 10px */
     box-sizing: border-box;
     scroll-behavior: smooth;
+    scroll-padding-top: 7rem; /* keeps anchor targets from hiding under the fixed top bar */
 }
 
 @media(max-width: 1000px) {
@@ -432,9 +433,32 @@ body:not(.user-is-tabbing) a:focus {
     background: linear-gradient(rgba(0, 0, 0, .25), rgba(0, 0, 0, .55));
 }
 
+/* Top bar: glued to the top of the screen with its own background */
 .header .nav {
-    position: relative;
-    z-index: 2;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 900; /* above page content, below the popups (1000) */
+    padding: 1.2rem max(var(--gutter-medium), calc((100vw - var(--container-max-width)) / 2));
+    background: rgba(0, 0, 0, .85);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border-bottom: var(--border-light);
+}
+
+@media(max-width: 1240px) {
+    .header .nav {
+        padding-left: var(--gutter-medium);
+        padding-right: var(--gutter-medium);
+    }
+}
+
+@media(max-width: 600px) {
+    .header .nav {
+        padding-left: var(--gutter-small);
+        padding-right: var(--gutter-small);
+    }
 }
 
 .header__text {
@@ -656,6 +680,12 @@ body:not(.user-is-tabbing) a:focus {
 
 .work__image {
     display: block;
+    transition: transform .4s ease;
+}
+
+.work__image-box:hover .work__image,
+.work__image-box:focus-visible .work__image {
+    transform: scale(1.04); /* gentle zoom; the box clips the overflow */
 }
 
 /* Guaranteed breathing room between the text and the image on desktop */
@@ -688,6 +718,41 @@ body:not(.user-is-tabbing) a:focus {
 
 .work__image-box:focus {
     outline: none; /* the slide-up bar is the focus indicator */
+}
+
+/* Always-visible badge so it's clear the image is clickable */
+.work__image-box::before {
+    content: 'Click for details';
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1;
+    padding: .4rem 1.2rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.4;
+    color: var(--white);
+    background: rgba(0, 0, 0, .7);
+    border: 1px solid var(--pink);
+    border-radius: 99px;
+    pointer-events: none;
+    transition: background .2s;
+}
+
+.work__image-box:hover::before,
+.work__image-box:focus-visible::before {
+    background: var(--pink);
+}
+
+/* Touch screens have no hover, so show the bottom bar all the time instead of the badge */
+@media(hover: none) {
+    .work__image-box::before {
+        display: none;
+    }
+
+    .work__image-box::after {
+        transform: translateY(0);
+    }
 }
 
 .modal {
@@ -816,4 +881,12 @@ body.modal-open {
 @keyframes modal-in {
     from { opacity: 0; transform: translateY(12px); }
     to   { opacity: 1; transform: none; }
+}
+
+/* Hint under the "My Work" heading */
+.work__hint {
+    margin: -2rem 0 var(--gutter-huge);
+    font-family: 'Jost', sans-serif;
+    font-size: var(--font-size-normal);
+    color: var(--pink);
 }
